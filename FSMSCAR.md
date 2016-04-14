@@ -2,6 +2,10 @@
 
 * [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSCAR.stl)
 
+<a href=https://github.com/firepick1/FireSlide/blob/master/Makerslide/wiki/images/FSMSCAR.stl>
+
+</a>
+
 ### Function
 3DP sliding plate rides on four [V-Wheels](https://www.inventables.com/technologies/smooth-idler-wheel-kit) 
 and supports either a [20x40x260 extrusion](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0) 
