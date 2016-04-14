@@ -8,4 +8,5 @@
 
 ### Function
 3DP idler uses a GT2 16T pulley as idler mounted on M5x50mm screw using two 5x10x4 ball bearings.
+Belt tension is simply adjusted using a slotted screwdriver.
 
