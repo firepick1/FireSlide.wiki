@@ -2,8 +2,8 @@
 
 * [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSCAR.stl)
 
-<a href=https://github.com/firepick1/FireSlide/blob/master/Makerslide/wiki/images/FSMSCAR.stl>
-
+<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSCAR.jpg>
+    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSCAR.jpg height=200px>
 </a>
 
 ### Function
