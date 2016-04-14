@@ -4,7 +4,8 @@
 
 ### Function
 3DP sliding plate rides on four [V-Wheels](https://www.inventables.com/technologies/smooth-idler-wheel-kit) 
-and supports [a 20x40x260 or 20x80x260 aluminum extrusion](http://us.misumi-ec.com/vona2/detail/110302684870) used as a 
+and supports [a 20x40x260 extrusion](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0) or 
+[20x80x260 extrusion](http://us.misumi-ec.com/vona2/detail/110302684870) used as a 
 universal work platform with industry standard connectors. 
 
 The 3DP design of the carriage provides some V-Wheel pinch force, and
