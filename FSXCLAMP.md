@@ -10,8 +10,8 @@
 Pair of 3DP clamps hold PCB board securely to 20x80 or 20x40 slider extrusion with M5 screws. An M2 screw can be used
 as a PCB stop for quick setup. Ruler scoring is provided every 10mm for rough measurement.
 Beveled face locks down common PCB thicknesses to extrusion. Clamp has a low profile that
-helps provides unrestricted PnP head travel. Clamp self-aligns to extrusion to maintain
-consistent 90&#x00b0; board angle.
+helps provides unrestricted PnP head travel. Clamp self-aligns to extrusion so that PCB is 
+parallel to extrusion. Clamp requires PCB with two parallel faces.
 
 ### Requires
 
