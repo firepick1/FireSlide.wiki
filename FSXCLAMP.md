@@ -1,4 +1,4 @@
-### FireSlide&trade; Extrusion Clamp
+### FireSlide&trade; PCB Clamp
 
 * [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSXCLAMP.stl)
 
