@@ -7,7 +7,7 @@
 </a>
 
 ### Function
-Replaces one [[FSMSCAR GT2 clamp]] with a GT2 clamp having a flag interruptor for 
+Replaces one [FSMSCAR GT2 clamp](FSMSCAR) with a GT2 clamp having a flag interruptor for 
 [optical endstops commonly found on RepRap printers](http://www.sainsmart.com/sainsmart-opto-endstop-switch-for-cnc-3d-printer-reprap-makerbot-prusa-mendel-ramps.html).
 Flag will pivot into proper position when GT2 belt is tensioned.
 
