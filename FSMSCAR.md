@@ -18,4 +18,13 @@ optional M3 screws.
 Notably, the 3DP carriage does NOT require 
 [eccentric spacers](https://www.inventables.com/technologies/eccentric-spacer).
 
+### Requires
 
+* M5x30mm screw (4) for V-Wheel axles
+* M3x12mm screw (2) for GT2 belt clamp
+* M3 nut (2) for GT2 belt clamp
+* [V-Wheel kit](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit#25203-02) (4) 
+* GT2 open bel to required length
+* M5x10mm screw (2-4) for attaching extrusion used as slider work platform
+* M5x10mm extrusion nut (2-4) for attaching extrusion used as slider work platform
+* OPTIONAL: M3 screw for increasing V-Wheel pinch (4)
