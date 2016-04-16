@@ -1,6 +1,6 @@
 ### FireSlide&trade; Optical Endstop Interruptor Flag
 
-* [3DP Printaple STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSOPTFLAG.stl)
+* [3DP Printable STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSOPTFLAG.stl)
 
 <a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSOPTFLAG.jpg>
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSOPTFLAG.jpg height=200px>
