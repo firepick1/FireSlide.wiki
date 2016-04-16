@@ -12,5 +12,18 @@ channel using a 16T pulley. Provides M3 mounting holes for
 [optical endstop](http://www.sainsmart.com/sainsmart-opto-endstop-switch-for-cnc-3d-printer-reprap-makerbot-prusa-mendel-ramps.html)
 Mount also has slots for inserting screwdriver to adjust belt tension.
 
+### Requires
+
+* M5x10mm screw (2)
+* M5 extrusion nut (2)
+* Nema 11 stepper with 5mm shaft (1)
+* M2.5x8mm screw for stepper (4)
+* GT2 16T pulley (1)
+* GT2 belt (twice as long as your MakerSlide)
+* RECOMMENDED: Optical endstop (1)
+* RECOMMENDED: M3x12mm screw for endstop (2)
+* RECOMMENDED: M3 nut (2)
+
+
 
 
