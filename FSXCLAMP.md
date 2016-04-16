@@ -29,4 +29,5 @@ parallel to extrusion. Clamp requires PCB with two parallel faces.
 * [3DP Nema 11 Stepper Mount](FSMSNEMA11)
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
+* [3DP PCB Clamp](FSXCLAMP)
 
