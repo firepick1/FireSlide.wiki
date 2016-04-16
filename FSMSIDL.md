@@ -23,10 +23,10 @@ Belt tension is simply adjusted using a slotted screwdriver.
 
 ### Assembly
 
-1. Attach GT2 belt to [FSMSCAR carriage](FSMSCAR), leaving one end loose for adjustement
-1. Thread M5x50mmscrew through one bearing 
-1. Thread M5x50mm screw with bearing into one (1) idler hole
-1. Slide GT2 pulley onto M5 screw
+1. Attach GT2 belt to [FSMSCAR carriage](FSMSCAR), leaving one end loose for adjustment
+1. Thread M5x50mm screw through one bearing 
+1. Thread M5x50mm screw with bearing through one (1) idler hole
+1. Slide GT2 pulley onto M5 screw so that it aligns with top slot in MakerSlide
 1. Slide GT2 belt onto pulley
 1. With M5x50mm screw in one (1) idler hole, take out the slack from the GT2 belt by pulling it through one of the FSMSCAR GT2 slots. Do not overtighten.
 1. Secure GT2 belt to FSMSCAR by tightening M3 screws on carriage.
