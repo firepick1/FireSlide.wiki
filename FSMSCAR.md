@@ -28,7 +28,8 @@ Notably, the 3DP carriage does NOT require
 * GT2 open bel to required length
 * M5x10mm screw (2-4) for attaching extrusion used as slider work platform
 * M5x10mm extrusion nut (2-4) for attaching extrusion used as slider work platform
-* OPTIONAL: M3 screw for increasing V-Wheel pinch (4)
+* OPTIONAL: M3 screw/nut for increasing V-Wheel pinch (4)
+
 
 ### See Also
 
