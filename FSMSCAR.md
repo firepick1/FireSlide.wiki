@@ -20,8 +20,9 @@ Notably, the 3DP carriage does NOT require
 
 ### Requires
 
-* M5x30mm screw (4) for V-Wheel axles
-* M3x12mm screw (2) for GT2 belt clamp
+* M5x30mm button head screw (4) for V-Wheel axles
+* M5 nut (4)
+* M3x12mm socket head screw (2) for GT2 belt clamp
 * M3 nut (2) for GT2 belt clamp
 * [V-Wheel kit](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit#25203-02) (4) 
 * GT2 open bel to required length
