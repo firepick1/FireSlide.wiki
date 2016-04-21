@@ -19,6 +19,7 @@ parallel to extrusion. Clamp requires PCB with two parallel faces.
 * M5 extrusion nut (2)
 * OPTIONAL: M2x12mm socket head screw for PCB stop (1)
 * OPTIONAL: M2 nut for PCB stop (1)
+* RECOMMENDED: [M5 Knob](FSXM5KNOB)
 
 ### See Also
 
