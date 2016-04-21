@@ -12,7 +12,7 @@ Simplifies (un-)fastening of sliding accessories such as [3DP PCB Clamp](FSXCLAM
 
 ### Requires
 
-* M5x12mm screw (1)
+* M5x12mm hex-head screw (1)
 
 ### See Also
 
