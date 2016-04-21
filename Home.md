@@ -11,7 +11,9 @@ light-duty slider system designed around aluminum extrusions such as
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg height=200px>
 </a>
 
-[See video](https://youtu.be/P_vKzbpp8ss)
+[See video](https://youtu.be/lx9efaf9rH4)
+
+For more information, consult the [FirePick newsgroup](https://groups.google.com/forum/#!forum/firepick)
 
 ### Components
 
