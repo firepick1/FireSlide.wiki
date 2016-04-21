@@ -34,5 +34,5 @@ with [FireStep](https://github.com/firepick1/FireStep/wiki) using the following:
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
 * [low-voltage DRV8834 driver](https://www.pololu.com/product/2134)
 * [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
-* [NEMA11](https://www.pololu.com/product/1205)
+* [NEMA11](https://www.pololu.com/product/1205) steppers will run hot at about 125&deg;F (52&deg;C)
 * 5V motor power supply
