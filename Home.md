@@ -28,11 +28,11 @@ For more information, consult the [FirePick newsgroup](https://groups.google.com
 
 ### Electronics
 There are many ways to drive FireSlide. The [video](https://groups.google.com/forum/#!forum/firepick) demonstrates FireSlide
-with [FireStep](https://github.com/firepick1/FireStep/wiki) using the following:
+using the following:
 
 * [Arduino Mega 2560](https://www.arduino.cc/en/Main/arduinoBoardMega2560)
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
-* [low-voltage DRV8834 driver](https://www.pololu.com/product/2134)
+* [DRV8834](https://www.pololu.com/product/2134) low-voltage stepper driver
 * [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
 * [NEMA11](https://www.pololu.com/product/1205) steppers will run hot at about 125&deg;F (52&deg;C)
-* 5V motor power supply
+* 5V motor power supply to RAMPS 5A pins (11A pins disconnected)
