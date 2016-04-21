@@ -26,3 +26,12 @@ For more information, consult the [FirePick newsgroup](https://groups.google.com
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
 
+### Electronics
+There are many ways to drive FireSlide. The [video](https://groups.google.com/forum/#!forum/firepick) demonstrates FireSlide
+with [FireStep](https://github.com/firepick1/FireStep/wiki) using the following:
+
+* [Arduino Mega 2560](https://www.arduino.cc/en/Main/arduinoBoardMega2560)
+* [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
+* [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
+* [NEMA11](https://www.pololu.com/product/1205)
+* 5V motor power supply
