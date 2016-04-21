@@ -10,6 +10,8 @@ light-duty slider system designed around aluminum extrusions.
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg height=200px>
 </a>
 
+[See video](https://youtu.be/P_vKzbpp8ss)
+
 ### Components
 
 * [MakerSlide Rail](https://www.inventables.com/technologies/makerslide) (choose your length)
