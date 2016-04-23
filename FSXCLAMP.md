@@ -19,6 +19,7 @@ parallel to extrusion. Clamp requires PCB with two parallel faces.
 * M5 extrusion nut (2)
 * OPTIONAL: M2x12mm socket head screw for PCB stop (1)
 * OPTIONAL: M2 nut for PCB stop (1)
+* RECOMMENDED: [M5 Knob](FSXM5KNOB)
 
 ### See Also
 
@@ -30,4 +31,5 @@ parallel to extrusion. Clamp requires PCB with two parallel faces.
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
+* [M5 Knob](FSXM5KNOB)
 

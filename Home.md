@@ -33,6 +33,7 @@ FireSlide is modular. The following are common variants. You can also make up yo
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
+* [M5 Knob](FSXM5KNOB)
 
 ### Electronics
 There are many ways to drive FireSlide. The [video](https://groups.google.com/forum/#!forum/firepick) demonstrates FireSlide
