@@ -39,7 +39,8 @@ Belt tension is simply adjusted using a slotted screwdriver.
 ### See Also
 
 * [MakerSlide Rail](https://www.inventables.com/technologies/makerslide) (choose your length)
-* [3DP Carriage](FSMSCAR) with 4 [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
+* [3DP Carriage (20x40 extrusion)](FSMSCAR) and [3DP Carriage (20x80 extrusion)](FSMSCAR-W) 
+* [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
 * [Universal Work Platform](http://us.misumi-ec.com/vona2/detail/110302684870/) 20x80mm aluminum extrusion compatible with M5 fasteners
 * [3DP Optical Endstop flag](FSMSOPTFLAG) for common RepRap optical endstops
 * [3DP Nema 11 Stepper Mount (16T)](FSMSNEMA11) and [3DP Nema 11 Stepper Mount (20T)](FSMSNEMA11-L)
