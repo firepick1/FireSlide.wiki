@@ -18,7 +18,7 @@ Belt tension is simply adjusted using a slotted screwdriver.
 * M5 locknut (1)
 * 5x10x4 bearing (2)
 * M3 nut (1)
-* GT2 16T pulley (1)
+* GT2 16T or 20T pulley (1)
 * GT2 belt attached in a loop to [FSMSCAR carriage](FSMSCAR) and [FSMSNEMA11 stepper pulley](FSMSNEMA11)
 
 ### Assembly

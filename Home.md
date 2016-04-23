@@ -15,7 +15,15 @@ light-duty slider system designed around aluminum extrusions such as
 
 For more information, consult the [FirePick newsgroup](https://groups.google.com/forum/#!forum/firepick)
 
-### Components
+### Variants
+FireSlide is modular. The following are common variants. You can also make up your own variant.
+
+| Model | Comment 
+| ----- | -------
+| [[FireSlide-16T]] | The original FireSlide provides the highest resolution and features a narrow 20x40 sliding work platform extrusion
+| [[FireSlide-20T]] | 25% faster than the original, this FireSlide features a wide 20x80 sliding work platform extrusion
+
+### See Also
 
 * [MakerSlide Rail](https://www.inventables.com/technologies/makerslide) (choose your length)
 * [3DP Carriage](FSMSCAR) with 4 [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
@@ -34,5 +42,5 @@ using the following:
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
 * [DRV8834](https://www.pololu.com/product/2134) low-voltage stepper driver
 * [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
-* [NEMA11](https://www.pololu.com/product/1205) steppers will run hot at about 125&deg;F (52&deg;C)
+* [NEMA11 standard](https://www.pololu.com/product/1205) or [NEMA11 high torque](https://www.pololu.com/product/1206) steppers will run hot at about 125&deg;F (52&deg;C)
 * 5V motor power supply to RAMPS 5A pins (11A pins disconnected)

@@ -1,0 +1,42 @@
+### FireSlide&trade; MakerSlide Nema 11 stepper mount (20T+)
+This Nema 11 mount variant trades precision for speed by using larger GT2 pulleys
+than the [smaller Nema 11 mount](FSMSNEMA11).
+
+* [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSNEMA11-L.stl)
+
+<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11.jpg>
+    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11.jpg height=200px>
+</a>
+
+### Function
+MakerSlide mount for Nema 11 5mm shaft stepper motor that drives GT2 belt running through MakerSlide top
+channel using a 20T pulley. Provides M3 mounting holes for 
+[optical endstop](http://www.sainsmart.com/sainsmart-opto-endstop-switch-for-cnc-3d-printer-reprap-makerbot-prusa-mendel-ramps.html)
+Mount also has slots for inserting screwdriver to adjust belt tension.
+
+### Requires
+
+* M5x20mm screw (1) for redirection idler
+* M5 nut (1) for redirection idler
+* M5x10mm screw (2)
+* M5 extrusion nut (2)
+* Nema 11 stepper with 5mm shaft (1)
+* 5x10x4 ball bearings (2)
+* M2.5x8mm screw for stepper (4)
+* GT2 20T pulley (1)
+* GT2 belt (twice as long as your MakerSlide)
+* RECOMMENDED: Optical endstop (1)
+* RECOMMENDED: M3x12mm screw for endstop (2)
+* RECOMMENDED: M3 nut (2)
+
+### See Also
+
+* [MakerSlide Rail](https://www.inventables.com/technologies/makerslide) (choose your length)
+* [3DP Carriage](FSMSCAR) with 4 [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
+* [Universal Work Platform](http://us.misumi-ec.com/vona2/detail/110302684870/) 20x80mm aluminum extrusion compatible with M5 fasteners
+* [3DP Optical Endstop flag](FSMSOPTFLAG) for common RepRap optical endstops
+* [3DP Nema 11 Stepper Mount](FSMSNEMA11)
+* [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
+* [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
+* [3DP PCB Clamp](FSXCLAMP)
+

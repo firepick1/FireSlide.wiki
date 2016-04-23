@@ -25,7 +25,7 @@ Notably, the 3DP carriage does NOT require
 * M3x12mm socket head screw (2) for GT2 belt clamp
 * M3 nut (2) for GT2 belt clamp
 * [V-Wheel kit](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit#25203-02) (4) 
-* GT2 open bel to required length
+* GT2 open belt to required length
 * M5x10mm screw (2-4) for attaching extrusion used as slider work platform
 * M5x10mm extrusion nut (2-4) for attaching extrusion used as slider work platform
 * OPTIONAL: M3 screw/nut for increasing V-Wheel pinch (4)
