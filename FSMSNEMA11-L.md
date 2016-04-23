@@ -4,8 +4,8 @@ than the [smaller Nema 11 mount](FSMSNEMA11).
 
 * [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSNEMA11-L.stl)
 
-<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11.jpg>
-    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11.jpg height=200px>
+<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-L.jpg>
+    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-L.jpg height=200px>
 </a>
 
 ### Function
@@ -20,8 +20,9 @@ Mount also has slots for inserting screwdriver to adjust belt tension.
 * M5 nut (1) for redirection idler
 * M5x10mm screw (2)
 * M5 extrusion nut (2)
-* Nema 11 stepper with 5mm shaft (1)
+* [High-torque Nema 11 stepper](https://www.pololu.com/product/1206) (1)
 * 5x10x4 ball bearings (2)
+* M5 washer for ball bearings (1)
 * M2.5x8mm screw for stepper (4)
 * GT2 20T pulley (1)
 * GT2 belt (twice as long as your MakerSlide)
