@@ -1,6 +1,6 @@
 ### FireSlide&trade; MakerSlide Nema 11 stepper mount (20T+)
 This Nema 11 mount variant trades precision for speed by using larger GT2 pulleys
-than the [smaller Nema 11 mount](FSMSNEMA11). 
+than the smaller [Nema 11 mount (16T)](FSMSNEMA11). 
 
 * [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSNEMA11-L.stl)
 
@@ -14,7 +14,7 @@ channel using a 20T pulley. Provides M3 mounting holes for
 [optical endstop](http://www.sainsmart.com/sainsmart-opto-endstop-switch-for-cnc-3d-printer-reprap-makerbot-prusa-mendel-ramps.html)
 Mount also has slots for inserting screwdriver to adjust belt tension.
 
-The wider GT2 pulley requires a repositioning idler (shown in image above) that keeps the GT2 belt from 
+The wider GT2 pulley requires a redirection idler (shown in image above) that keeps the GT2 belt from 
 bottoming out in the Makerslide channel.
 
 ### Requires

@@ -1,4 +1,4 @@
-### FireSlide&trade; MakerSlide Nema 11 stepper mount 
+### FireSlide&trade; MakerSlide Nema 11 stepper mount  (16T)
 
 * [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSNEMA11.stl)
 
