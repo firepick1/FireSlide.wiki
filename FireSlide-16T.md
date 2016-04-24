@@ -33,7 +33,7 @@ using the following:
 * [Arduino Mega 2560](https://www.arduino.cc/en/Main/arduinoBoardMega2560)
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
 * [DRV8834](https://www.pololu.com/product/2134) low-voltage stepper driver
-* [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
+* [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller {"systv":0.7, "sysmv":18000}
 * [NEMA11 high-torque](https://www.pololu.com/product/1206) or [NEMA11](https://www.pololu.com/product/1205) steppers 
 * 5V motor power supply to RAMPS 5A pins (11A pins disconnected)
 

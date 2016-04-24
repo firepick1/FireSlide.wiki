@@ -2,8 +2,9 @@
 The FireSlide&trade; Maximus trades precision for speed by using larger GT2 pulleys.
 It also sports a wider 20x80mm work platform extrusion.
 
-Maximus will run about 25% faster than [FireSlide-16T Precise](FireSlide-16T).
-In addition to being faster, the FireSlide-20T may also handle longer slide MakerSlides (25% longer)
+Maximus will run about 25% faster than [FireSlide-16T Precise](FireSlide-16T) with a light load.
+Heavier loads may require lower speeds.
+In addition to being potentially faster, the FireSlide-20T may also handle longer slide MakerSlides (25% longer)
 according to your software.
 With 20-tooth pulleys you will get a theoretical resolution of 0.0125mm/microstep
 with 200-step motors and 16-microsteps, which supplies more than enough precision
@@ -40,7 +41,7 @@ using the following:
 * [Arduino Mega 2560](https://www.arduino.cc/en/Main/arduinoBoardMega2560)
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
 * [DRV8834](https://www.pololu.com/product/2134) low-voltage stepper driver
-* [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
+* [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller {"systv":0.3, "sysmv":8000}
 * [NEMA11 high-torque](https://www.pololu.com/product/1206) stepper
 * 5V motor power supply to RAMPS 5A pins (11A pins disconnected)
 
