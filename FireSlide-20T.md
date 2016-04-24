@@ -7,14 +7,11 @@ With 20-tooth pulleys you will get a theoretical resolution of 0.0125mm/microste
 with 200-step motors and 16-microsteps, which supplies more than enough precision
 for most applications. 
 
-<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSCAR.jpg>
-    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSCAR.jpg height=200px>
+<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg>
+    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg height=200px>
 </a>
 <a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg>
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg height=200px>
-</a>
-<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg>
-    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg height=200px>
 </a>
 
 [See video](https://youtu.be/lx9efaf9rH4)
