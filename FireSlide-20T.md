@@ -24,7 +24,7 @@ For more information, consult the [FirePick newsgroup](https://groups.google.com
 * [3DP 20x80 Wide Carriage](FSMSCAR-W) with 4 [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
 * [Universal Work Platform](http://us.misumi-ec.com/vona2/detail/110302684870/) 20x80mm aluminum extrusion compatible with M5 fasteners
 * [3DP Optical Endstop flag](FSMSOPTFLAG) for common RepRap optical endstops
-* [3DP Nema 11 Stepper Mount](FSMSNEMA11-20T) for larger pulleys
+* [3DP Nema 11 (20T) Stepper Mount](FSMSNEMA11-20T) for larger pulleys
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
