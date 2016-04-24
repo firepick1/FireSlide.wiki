@@ -11,6 +11,8 @@ MakerSlide mount for Nema 11 5mm shaft stepper motor that drives GT2 belt runnin
 channel using a 16T pulley. Provides M3 mounting holes for 
 [optical endstop](http://www.sainsmart.com/sainsmart-opto-endstop-switch-for-cnc-3d-printer-reprap-makerbot-prusa-mendel-ramps.html)
 Mount also has slots for inserting screwdriver to adjust belt tension.
+The height of the stepper mount provides clearance for extrusions passing over it, which maximizes the carriage
+traversal distance for a given MakerSlide length.
 
 A provided, optional spacing washer can assist with exact GT2 pulley alignment.
 
