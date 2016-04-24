@@ -2,10 +2,10 @@
 This Nema 11 mount variant trades precision for speed by using larger GT2 pulleys
 than the smaller [Nema 11 mount (16T)](FSMSNEMA11). 
 
-* [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSNEMA11-L.stl)
+* [3DP STL](https://github.com/firepick1/FireSlide/blob/master/Makerslide/STL/FSMSNEMA11-20T.stl)
 
-<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-L.jpg>
-    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-L.jpg height=200px>
+<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg>
+    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg height=200px>
 </a>
 
 ### Function
@@ -40,7 +40,7 @@ bottoming out in the Makerslide channel.
 * [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
 * [Universal Work Platform](http://us.misumi-ec.com/vona2/detail/110302684870/) 20x80mm aluminum extrusion compatible with M5 fasteners
 * [3DP Optical Endstop flag](FSMSOPTFLAG) for common RepRap optical endstops
-* [3DP Nema 11 Stepper Mount (16T)](FSMSNEMA11) and [3DP Nema 11 Stepper Mount (20T)](FSMSNEMA11-L)
+* [3DP Nema 11 Stepper Mount (16T)](FSMSNEMA11) and [3DP Nema 11 Stepper Mount (20T)](FSMSNEMA11-20T)
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)

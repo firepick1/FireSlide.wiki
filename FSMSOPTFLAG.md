@@ -23,7 +23,7 @@ Flag will pivot into proper position when GT2 belt is tensioned.
 * [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
 * [Universal Work Platform](http://us.misumi-ec.com/vona2/detail/110302684870/) 20x80mm aluminum extrusion compatible with M5 fasteners
 * [3DP Optical Endstop flag](FSMSOPTFLAG) for common RepRap optical endstops
-* [3DP Nema 11 Stepper Mount (16T)](FSMSNEMA11) and [3DP Nema 11 Stepper Mount (20T)](FSMSNEMA11-L)
+* [3DP Nema 11 Stepper Mount (16T)](FSMSNEMA11) and [3DP Nema 11 Stepper Mount (20T)](FSMSNEMA11-20T)
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
