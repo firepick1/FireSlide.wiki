@@ -17,6 +17,8 @@ Mount also has slots for inserting screwdriver to adjust belt tension.
 The wider GT2 pulley requires a redirection idler (shown in image above) that keeps the GT2 belt from 
 bottoming out in the Makerslide channel.
 
+A provided, optional spacing washer can assist with exact GT2 pulley alignment.
+
 ### Requires
 
 * M5x20mm screw (1) for redirection idler

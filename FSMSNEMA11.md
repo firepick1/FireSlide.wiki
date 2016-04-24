@@ -12,6 +12,8 @@ channel using a 16T pulley. Provides M3 mounting holes for
 [optical endstop](http://www.sainsmart.com/sainsmart-opto-endstop-switch-for-cnc-3d-printer-reprap-makerbot-prusa-mendel-ramps.html)
 Mount also has slots for inserting screwdriver to adjust belt tension.
 
+A provided, optional spacing washer can assist with exact GT2 pulley alignment.
+
 ### Requires
 
 * M5x10mm screw (2)
