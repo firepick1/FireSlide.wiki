@@ -28,12 +28,18 @@ A provided, optional spacing washer can assist with exact GT2 pulley alignment.
 * [High-torque Nema 11 stepper](https://www.pololu.com/product/1206) (1)
 * 5x10x4 ball bearings (2)
 * M5 washer for ball bearings (1)
-* M2.5x8mm screw for stepper (4)
+* M2.5x8-10mm screw for stepper (4)
 * GT2 20T pulley (1)
 * GT2 belt (twice as long as your MakerSlide)
 * RECOMMENDED: Optical endstop (1)
 * RECOMMENDED: M3x12mm screw for endstop (2)
 * RECOMMENDED: M3 nut (2)
+
+### Assembly
+
+* The provided stepper washer can sometimes be useful in getting the exact spacing necessary for proper alignment between the GT2 pulley and the MakerSlide channel
+* Use the notch in the mount to reposition and tighten the pulley as needed
+* Steppers run hot (125&deg;F is typical) and you may want to anneal your mount by running it for 30m or longer without belt tension. Annealing will relieve stress crystallize the pastic for stability under stress.
 
 ### See Also
 

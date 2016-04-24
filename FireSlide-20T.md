@@ -41,7 +41,7 @@ using the following:
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
 * [DRV8834](https://www.pololu.com/product/2134) low-voltage stepper driver
 * [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
-* [NEMA11 high-torque](https://www.pololu.com/product/1206) steppers will run hot at about 125&deg;F (52&deg;C)
+* [NEMA11 high-torque](https://www.pololu.com/product/1206) stepper
 * 5V motor power supply to RAMPS 5A pins (11A pins disconnected)
 
 ### Assembly
