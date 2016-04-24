@@ -25,7 +25,7 @@ For more information, consult the [FirePick newsgroup](https://groups.google.com
 ### Components
 
 * [MakerSlide Rail](https://www.inventables.com/technologies/makerslide) (choose your length)
-* [3DP 20x80 Wide Carriage](FSMSCAR-W) with 4 [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
+* [3DP 20x80 Wide Carriage](FSMSCAR80) with 4 [V-wheels](https://www.inventables.com/technologies/dual-bearing-v-wheel-kit)
 * [Universal Work Platform](http://us.misumi-ec.com/vona2/detail/110302684870/) 20x80mm aluminum extrusion compatible with M5 fasteners
 * [3DP Optical Endstop flag](FSMSOPTFLAG) for common RepRap optical endstops
 * [3DP Nema 11 (20T) Stepper Mount](FSMSNEMA11-20T) for larger pulleys
