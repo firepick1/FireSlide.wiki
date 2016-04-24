@@ -1,11 +1,15 @@
-### FireSlide&trade; Zippy GT2 20T
-The zippy version of FireSlide trades precision for speed by using larger GT2 pulleys.
-It will run about 25% faster than [FireSlide-16T](FireSlide-16T).
+### FireSlide&trade; Maximus GT2 20T
+The FireSlide&trade; Maximus trades precision for speed by using larger GT2 pulleys.
+It also sports a wider 20x80mm work platform extrusion.
+
+Maximus will run about 25% faster than [FireSlide-16T Precise](FireSlide-16T).
 In addition to being faster, the FireSlide-20T may also handle longer slide MakerSlides (25% longer)
 according to your software.
 With 20-tooth pulleys you will get a theoretical resolution of 0.0125mm/microstep
 with 200-step motors and 16-microsteps, which supplies more than enough precision
 for most applications. 
+Be sure to use a [NEMA11 high-torque](https://www.pololu.com/product/1206) 
+stepper to move the higher mass of the 20x80mm work platform extrusion.
 
 <a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg>
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg height=200px>
@@ -37,7 +41,7 @@ using the following:
 * [RAMPS1.4](http://reprap.org/wiki/RAMPS_1.4)
 * [DRV8834](https://www.pololu.com/product/2134) low-voltage stepper driver
 * [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
-* [NEMA11](https://www.pololu.com/product/1205) steppers will run hot at about 125&deg;F (52&deg;C)
+* [NEMA11 high-torque](https://www.pololu.com/product/1206) steppers will run hot at about 125&deg;F (52&deg;C)
 * 5V motor power supply to RAMPS 5A pins (11A pins disconnected)
 
 ### Assembly
