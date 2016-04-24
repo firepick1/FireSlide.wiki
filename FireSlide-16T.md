@@ -36,3 +36,22 @@ using the following:
 * [FireStep](https://github.com/firepick1/FireStep/wiki) smooth motion controller 
 * [NEMA11](https://www.pololu.com/product/1205) steppers will run hot at about 125&deg;F (52&deg;C)
 * 5V motor power supply to RAMPS 5A pins (11A pins disconnected)
+
+### Assembly
+FireSlide assembly presents a puzzle and a paradox.
+Although the pieces fit together as shown, you may find yourself wondering
+how to fasten the extrusion to the carrige AND tighten the GT2 belt. 
+It's easy to tighten either separately, but the carriage blocks the access to
+the GT2 belt attachment points. For those of you not interested in solving
+fun puzzles, here's a hint:
+
+1. Insert the M5x50mm idler screw through only one (1) of the idler screw holes so that it will tilt and give you room to tighten the GT2 belt
+1. Take out the slack in the GT2 belt so that it is not floppy AND not tight. Excess tensioning or looseness at this point will just frustrate you later. 
+1. Tighten M3 screws that fix the GT2 belt. Don't worry about GT2 belt stray ends sticking up--they go right into the work platform extrusion channels.
+1. Complete idler assembly by using a screwdriver to lever the M5x50 idler screw into position. This is why you don't want excess tightness in the GT2 belt. If you have done the previous steps "just right", you'll find that no other belt tensioning is required. However, if the GT2 belt is still too loose, use the screwdriver slots on to slide the idler away from the extrusion and thereby tighten the belt.
+1. Slide the 20x40 work platform extrusion onto the extrusion and tighten the M5 screws on the bottom of the carriage to fix the work platform in place.
+1. Attach the V-wheels one pair at a time to the carriage and Makerslide. Leave nuts loose until all four are in place.
+
+Once you get the knack of FireSlide assembly, you'll be able to assemble them quickly. For amusement you can keep a disassembled one on hand to torture your friends. "Hey, can you put this together like THAT?"
+
+
