@@ -13,6 +13,9 @@ for most applications.
 <a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg>
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg height=200px>
 </a>
+<a href=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg>
+    <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FSMSNEMA11-20T.jpg height=200px>
+</a>
 
 [See video](https://youtu.be/lx9efaf9rH4)
 
