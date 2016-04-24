@@ -19,7 +19,7 @@ stepper to move the higher mass of the 20x80mm work platform extrusion.
     <img src=https://raw.githubusercontent.com/wiki/firepick1/FireSlide/images/FireSlide.jpg height=200px>
 </a>
 
-[See video](https://youtu.be/lx9efaf9rH4)
+[See video](https://youtu.be/oEPeILmZblA)
 
 For more information, consult the [FirePick newsgroup](https://groups.google.com/forum/#!forum/firepick)
 
