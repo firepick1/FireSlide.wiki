@@ -40,7 +40,7 @@ using the following:
 ### Assembly
 FireSlide assembly presents a puzzle and a paradox.
 Although the pieces fit together as shown, you may find yourself wondering
-how to fasten the extrusion to the carrige AND tighten the GT2 belt. 
+how to fasten the extrusion to the carriage AND tighten the GT2 belt. 
 It's easy to tighten either separately, but the carriage blocks the access to
 the GT2 belt attachment points. For those of you not interested in solving
 fun puzzles, here's a hint:
