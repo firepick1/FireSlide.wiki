@@ -28,4 +28,6 @@ Flag will pivot into proper position when GT2 belt is tensioned.
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
 * [M5 Knob](FSXM5KNOB)
+* [Flywheel for 16mm pulley](FLY16)
+* [Flywheel for 5mm shart](FLYN17-5)
 

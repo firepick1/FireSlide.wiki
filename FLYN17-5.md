@@ -13,9 +13,9 @@ to act as a [flywheel for dampening rough mid-range resonances](https://youtu.be
 that can cause step loss during
 start/stop phases of a stepper movement. 
 
-Moment of inertia about an axis is given sum of mass times square of radius. Wound wire therefore
-provides maximum moment of inertia for weight of wire. Wire is wound in two separate layers, each
-fixed at its endpoints by inserting wire ends into provided holes in the flywheel. 
+Moment of inertia about an axis is given as sum of mass times square of radius. Wire wound around a cylinder
+therefore provides maximum moment of inertia for the mass of the wire. The wire is wound in two separate layers, each
+fixed at its endpoints by embedding wire ends to provided holes in the flywheel. 
 First layer of wire is wound clockwise and second layer
 counter-clockwise to keep layers from tangling with each other. 
 Copper is recommended for density, but other wire may work as well.

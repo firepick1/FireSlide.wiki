@@ -47,4 +47,6 @@ after the 20x80 work platform extrusion is fixed to the carriage.
 * [3DP Idler](FSMSIDL) tensions belt with slotted screwdriver
 * [GT2 6mm Synchronous Belt Drive](http://reprap.org/wiki/GT2_Timing_Belt) with two 16T pulleys 
 * [3DP PCB Clamp](FSXCLAMP)
+* [Flywheel for 16mm pulley](FLY16)
+* [Flywheel for 5mm shart](FLYN17-5)
 
